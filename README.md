@@ -10,11 +10,3 @@ The item references, guides, and browser shop calculators live on the wiki:
 - [First-week guide](https://probably-stolen.net/guides/first-week/)
 
 Contact: contact@probably-stolen.net
-
-
-
-
-
-
-
-
